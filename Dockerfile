@@ -7,7 +7,7 @@ FROM eclipse-temurin:17-jre
 RUN mkdir /app
 WORKDIR /app
 RUN apt-get update && \
-    apt-get install --no-install-recommends -y git &&\
+    apt-get install --no-install-recommends -y git openssh-client &&\
     apt-get clean && \
     rm -rf /var/lib/apt/lists/*
 COPY --from=build /home/gradle/src/build/libs/StreetCompleteStats-0.0.1-all.jar /app/StreetCompleteStats-all.jar
