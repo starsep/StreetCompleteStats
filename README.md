@@ -8,8 +8,9 @@ Inspired by https://streetcompleteness.haukauntrie.de
 docker build -t streetcompletestats .
 docker run --rm \
     -v "$(pwd)/data:/app/data" \
-    --env GITHUB_USERNAME=example \
-    --env GITHUB_TOKEN=12345 \
+    --env FORGEJO_USERNAME=example \
+    --env FORGEJO_TOKEN=12345 \
+    --env FORGEJO_HOST=git.example.com \
     --env TZ=Europe/Warsaw \
     -t streetcompletestats
 ```
